@@ -1,0 +1,17 @@
+{
+ "name": "cbc_apriltag",
+ "group": "CAL_C",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "above guessing, wrong ids at most 1 %",
+ "metric": "detection rate with the correct id",
+ "value": 0.9367,
+ "chance": 0.0017,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.035,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-26 07:03",
+ "notes": "AprilTag 3 detector (Wang & Olson 2016; Krogius et al. 2019) through the pupil-apriltags wheel; ArUco (Garrido-Jurado et al. 2014) through OpenCV; rendered images, no real camera; 300 images, 1 wrong ids, mean corner error 0.12 px, tags smaller than 40 px 86/98 detected; ArUco 4x4 in the same poses 0.950; 128 s CPU; seed 777"
+}
